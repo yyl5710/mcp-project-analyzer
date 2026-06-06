@@ -1,0 +1,61 @@
+{
+  "name": "mcp-project-analyzer",
+  "version": "1.0.0",
+  "description": "MCP tool: scan project structure & module content, optimized for AI consumption",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-project-analyzer": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "project-analyzer",
+    "vue",
+    "react",
+    "ai",
+    "code-analysis",
+    "dead-code",
+    "dependency-graph"
+  ],
+  "author": {
+    "name": "yyl",
+    "email": "850156593@qq.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yyl/mcp-project-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yyl/mcp-project-analyzer/issues"
+  },
+  "homepage": "https://github.com/yyl/mcp-project-analyzer#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.29.7",
+    "@babel/traverse": "^7.29.7",
+    "@babel/types": "^7.29.7",
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "@vue/compiler-sfc": "^3.5.35",
+    "css-tree": "^3.2.1",
+    "dependency-cruiser": "^17.4.3",
+    "enhanced-resolve": "^5.22.2",
+    "fast-glob": "^3.3.3",
+    "knip": "^5.88.1"
+  },
+  "devDependencies": {
+    "@types/babel__traverse": "^7.28.0",
+    "@types/css-tree": "^2.3.11",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
